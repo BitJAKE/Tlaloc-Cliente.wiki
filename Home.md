@@ -7,6 +7,12 @@
 
 # Qué es Tláloc
 
+Primero que nada aclaremos la **pregunta**, ¿Por qué Tláloc?. Escogimos este nombre a nuestro sitio web por lo que este representa, Tláloc es el nombre de un Dios que fue importante para las antiguas civilizaciones de Mesoamerica, esta en náhuatl, y era la deidad de la lluvia, de los cerros, del agua y de la fertilidad. El era el señor del Tlalocán que era la representacion de un "paraiso" un lugar donde siempre habia buen tiempo, buenas vibras y mas que todo, era el lugar de una eterna primavera, a lo cual siempre se le atribuye lo mismo a nuestro pais Guatemala, "el pais de la eterna primavera"
+
+> Si quieres saber un poco mas, <a href="https://youtu.be/8zlydJmQHak" target="_blank">Mira este video ↗</a>
+
+<!-- [Mira este video](https://youtu.be/8zlydJmQHak) -->
+
 Tláloc es un sitio web guatemalteco orientado a concientizar sobre el medio ambiente, por ello contamos con distintas secciones dentro del sitio para lograr este objetivo, estas secciones son:
 
 ## Blog ambiental
