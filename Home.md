@@ -1,4 +1,4 @@
-![LogoTlaloc](/img/TlalocLogo.png)
+![LogoTlaloc](img/TlalocLogo.png)
 
 1. [Qué es Tláloc](#qué-es-tláloc)
 2. [Por qué fue creado Tláloc](#por-qué-fue-creado-tláloc)
