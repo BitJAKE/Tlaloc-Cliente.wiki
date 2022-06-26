@@ -40,7 +40,7 @@ Tláloc está destinado para cualquier persona que desea familiarizarse con el m
 
 # Quiénes desarrollaron Tláloc
 
-Tláloc fue desarrollado por [bitJake](https://github.com/BitJAKE), un equipo conformado por estudiantes universitarios de 5to año de la carrera de Ingeniria en Informatica y Sistemas en la URL de Quetzaltenango
+Tláloc fue desarrollado por [bitJake](https://github.com/BitJAKE), un equipo conformado por estudiantes universitarios de 5to año de la carrera de Ingeniería en informática y Sistemas en la URL de Quetzaltenango
 
 Los integrantes de bitJake son los siguientes:
 
@@ -63,6 +63,3 @@ Los integrantes de bitJake son los siguientes:
 
 - [Perfil de Github](https://github.com/AGMH16)
 - Gmail 📧: <agmh.116@gmail.com>
-
-Link para el proceso de diseño en figma
-https://www.figma.com/file/iikqvJYF59Yrx3XMiVaCIa/Tlaloc-Desig
